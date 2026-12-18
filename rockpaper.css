@@ -1,0 +1,77 @@
+.style
+{
+   justify-self: center;
+   background-color: rgb(99, 90, 80);
+   
+   width: 80lvw;
+   border-radius: 2vw;
+}
+#head
+{
+  font-size: 4lvw;
+  color: white;
+  display: flex;
+  justify-self: center;
+  margin: 2vw;
+}
+.box
+{
+    display: flex;
+    justify-content:center;
+}
+#rock
+{
+     font-size:2lvw;
+    color: rgb(255, 255, 255);
+    background-color: rgb(183, 181, 178);
+    border-color: rgb(240, 107, 6);
+    border-radius: 2lvw;
+    margin: 1lvw;
+    height: 7lvw;
+    width: 8lvw;
+}
+#paper
+{
+     font-size:2lvw;
+    color: rgb(255, 255, 255);
+    background-color: rgb(183, 181, 178);
+    border-color: rgb(240, 107, 6);
+    border-radius: 2vw;
+    margin: 1vw;
+    height: 7vw;
+    width: 8vw;  
+}
+#scissore
+{
+     font-size:1.7lvw;
+   color: rgb(255, 255, 255);
+    background-color: rgb(183, 181, 178);
+    border-color: rgb(240, 107, 6);
+    border-radius: 2vw;
+    margin: 1vw;
+    height: 7vw;
+    width: 8vw;
+}
+
+#submit
+{
+     font-size:2lvw;
+    background-color: rgb(240, 107, 6);
+    border-color: white;
+    border-radius: 2vw;
+     margin: 1vw;
+    height: 7vw;
+    width: 8vw;
+}
+.display
+{
+    display: flex;
+    justify-content: auto;
+    flex-direction: column;
+    padding: 3vw;
+    color: rgb(255, 255, 255);  
+    line-height: 1.5;
+    white-space: pre-line;
+    margin: 10px 0;
+
+}
